@@ -127,7 +127,7 @@ Steam ライブラリ → SAOFD 右クリック → プロパティ → 一般 �
 * **フレームレート上限**：ゲーム仕様上、FPS が変動するとマウス視点感度が変わります。感度を安定させたい場合は RTSS やドライバ側で安定した FPS に固定してください。
 
 ### 4. NIC ドライバ更新（特に Realtek 標準ドライバのままの場合）
-Windows 標準の古い Realtek ドライバ（例：2020 年版 `10.39.*`）のままになっている PC が多く見られます。マザーボード公式サイト・Realtek 公式・Microsoft Update カタログから最新の Windows 11 ドライバ（NetAdapterCx `1168.*` / `1125.*` または NDIS `10.7x.*`）へ更新し、更新後に **`2_Apply_OS_Network_Opt.bat`** を再実行すると効果的です。
+Windows 標準の古い Realtek ドライバのままなら更新。マザーボード公式サイト・Realtek 公式・Microsoft Update カタログから最新のドライバへ更新し、更新後に **`2_Apply_OS_Network_Opt.bat`** を再実行すると効果的です。
 
 ---
 
