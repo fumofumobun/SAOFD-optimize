@@ -1,0 +1,8 @@
+; Optional 30Hz Movement Sync (matches 30Hz server tick; default is 0.0666 = 15Hz)
+
+[/Script/Engine.GameNetworkManager]
+ClientNetSendMoveDeltaTime=0.0333
+ClientNetSendMoveDeltaTimeThrottled=0.0333
+ClientNetSendMoveDeltaTimeStationary=0.05
+ClientNetSendMoveThrottleAtNetSpeed=10000
+ClientNetSendMoveThrottleOverPlayerCount=30
